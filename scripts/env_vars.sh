@@ -1,0 +1,3 @@
+export SCAFFOLD_K=220
+export LATENT_DIM=64
+export DATA_SIZE=724

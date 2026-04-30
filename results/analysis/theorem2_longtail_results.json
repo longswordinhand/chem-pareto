@@ -1,0 +1,16 @@
+{
+    "distribution": {
+        "total_molecules": 2825,
+        "total_scaffolds": 954,
+        "top_10_percent_coverage": 0.5267,
+        "cv": 1.876,
+        "k_eff": 211.1,
+        "correction_factor": 0.2213
+    },
+    "theorem_validation": {
+        "N_samples": 100,
+        "alpha_theoretical": 9.54,
+        "alpha_corrected": 2.11,
+        "status": "Valid"
+    }
+}

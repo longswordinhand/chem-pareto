@@ -1,0 +1,6 @@
+{
+    "name": "Chem-Pareto V3 (Semi-VAE + UCB)",
+    "duration_sec": 70.78564643859863,
+    "stdout": "oaded 49 valid scaffold latents.\n2. Loading BNN Proxy...\n3. Initializing Environment and MO-PPO Agent...\n\n4. Starting RL Training Loop (1000 episodes)...\n  Episode      1 | Total Delta HV: 2976.9252 | Front Size: 5 | Beta: 2.00\n  Episode    100 | Total Delta HV: 0.0000 | Front Size: 500 | Beta: 1.99\n  Episode    200 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.98\n  Episode    300 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.97\n  Episode    400 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.96\n  Episode    500 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.95\n  Episode    600 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.94\n  Episode    700 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.93\n  Episode    800 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.92\n  Episode    900 | Total Delta HV: 0.0000 | Front Size: 1000 | Beta: 1.91\n  Episode   1000 | Total Delta HV: 1526.0336 | Front Size: 1000 | Beta: 1.90\n\n\u2705 Main RL Training Complete!\n",
+    "error": null
+}

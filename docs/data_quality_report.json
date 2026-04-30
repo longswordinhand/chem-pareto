@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-04-27T17:21:33.661669",
+  "files_checked": [
+    "AR",
+    "AR_clean",
+    "PSMA",
+    "PSMA_clean",
+    "BindingDB",
+    "Merged",
+    "WithScaffolds"
+  ],
+  "all_passed": true,
+  "results_summary": {
+    "AR_count": 1000,
+    "PSMA_count": 146,
+    "merged_count": 724
+  }
+}

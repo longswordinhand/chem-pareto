@@ -1,0 +1,14 @@
+# CHEM-PARETO 关键参数
+# 生成时间: 2026-04-27 17:21:33.025171
+
+k (骨架数量) = 220
+N (化合物数量) = 724
+latent_dim = 64 (预设)
+epsilon = 0.1 (预设)
+
+## 分子属性统计
+
+MW: mean=385.6, std=120.3, range=[220.3, 943.3]
+LogP: mean=4.74, std=1.36
+HBD: mean=2.0, max=6
+HBA: mean=4.6, max=10

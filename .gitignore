@@ -1,0 +1,55 @@
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+python/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data and Models (Too large for GitHub)
+data/chembl_*.csv
+data/psma_*.csv
+checkpoints/*.pt
+!checkpoints/moppo_ar_final.pt
+!checkpoints/vae_ar_v3_best.pt
+!checkpoints/bnn_proxy_best.pt
+
+# Results and Logs
+logs/
+results/docking/
+results/analysis/*.png
+!results/novelty_analysis.csv
+!results/final_v3_evaluation.csv
+
+# OS
+.DS_Store
+Thumbs.db
+data/docking/gnina*

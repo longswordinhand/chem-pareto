@@ -1,0 +1,11 @@
+smiles,score
+Cc1c(C(O)(C(F)(F)F)C(F)(F)F)ccc(C#N)c1Cl,-9.15
+O=c1cc(Cl)c2cc(N(CC(F)(F)F)CC(F)(F)F)ccc2[nH]1,-9.2
+N#Cc1ccc(C(O)(C2CC2)C(F)(F)F)c(Cl)c1Cl,-8.51
+O=c1ccc2cc(N(CC(F)(F)F)CC(F)(F)F)ccc2[nH]1,-9.72
+CC(O)(c1ccc(C#N)c(Cl)c1Cl)C(F)(F)F,-8.38
+N#Cc1ccc(C(O)(C2CCC2)C(F)(F)F)c(Cl)c1Cl,-8.9
+N#CC[C@H]1[C@@H](O)CC(=O)N1c1ccc(C#N)c(Cl)c1,-7.69
+N#Cc1ccc(C(O)(C2CCCC2)C(F)(F)F)cc1Cl,-9.07
+Cc1cc(=O)[nH]c2ccc(N(CC(F)(F)F)CC(F)(F)F)cc12,-8.98
+O=c1cc(C(F)(F)F)c2cc(NCC(F)(F)C(F)(F)F)ccc2[nH]1,-9.8

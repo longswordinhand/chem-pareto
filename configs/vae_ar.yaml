@@ -1,0 +1,20 @@
+model:
+  latent_dim: 64
+  encoder_hidden_dims: [128, 64, 32]  # 减小复杂度，防止过拟合
+  decoder_hidden_dim: 256
+  decoder_num_layers: 2
+  beta: 0.1
+
+training:
+  epochs: 300
+  batch_size: 4
+  gradient_accumulation: 16
+  learning_rate: 5e-4  # 降低学习率
+  early_stop_patience: 30
+  mixed_precision: true
+  dropout_rate: 0.2   # 增加 dropout 防止过拟合
+
+data:
+  train_ratio: 0.7   # 减少验证集比例
+  val_ratio: 0.15
+  test_ratio: 0.15
