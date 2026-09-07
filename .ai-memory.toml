@@ -1,0 +1,16 @@
+workspace = "yguo56-research"
+project = "chem-pareto"
+project_strategy = "repo-root"
+drop_subagent_captures = "true"
+
+[briefing]
+inject_on_session_start = "true"
+max_chars = 4000
+
+[capture]
+ignore_paths = [
+  ".env", ".env.*", "**/.env", "**/.env.*",
+  "**/.git/**", "**/secrets/**", "**/credentials/**",
+  "data/raw/**", "checkpoints/**",
+  "~/.ssh/**", "~/.aws/**", "~/.gnupg/**", "~/.config/gcloud/**"
+]
