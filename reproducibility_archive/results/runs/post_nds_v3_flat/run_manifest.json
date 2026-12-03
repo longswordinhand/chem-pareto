@@ -1,0 +1,8 @@
+{
+  "baseline": "flat",
+  "seed": 42,
+  "episodes": 10000,
+  "started_at_utc": "2026-06-02T16:40:03.727997+00:00",
+  "bnn_run_tag": "post_nds_v1",
+  "finished_at_utc": "2026-06-02T16:47:50.940592+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "tag_prefix": "jmgm_dec2026_purehv",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "completed_runs": 3,
+  "nd_front_size_mean": 15.666666666666666,
+  "nd_front_size_std": 1.247219128924647,
+  "runs": [
+    {
+      "seed": 42,
+      "nd_front_size": 14,
+      "final_delta_hv_sum": 0.0
+    },
+    {
+      "seed": 43,
+      "nd_front_size": 17,
+      "final_delta_hv_sum": 0.0
+    },
+    {
+      "seed": 44,
+      "nd_front_size": 16,
+      "final_delta_hv_sum": 0.0
+    }
+  ],
+  "finished_at_utc": "2026-12-02T04:35:04.750552+00:00"
+}

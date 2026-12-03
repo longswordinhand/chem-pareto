@@ -1,0 +1,4 @@
+Model,mean,std,ci_lo,ci_hi,min,n,top_n,metric
+Random latent (v3),-7.475499999999999,3.4549910122512393,-8.837525000000001,-5.873975,-11.15,20,20,GNINA_Vina_kcal_mol
+Uniform pool (v3),-8.7925,0.524674084300761,-9.0260125,-8.578987499999997,-9.89,20,20,GNINA_Vina_kcal_mol
+Halogen enum (audit),-8.693000000000001,0.44090934740780785,-8.878,-8.5044875,-9.47,20,20,GNINA_Vina_kcal_mol

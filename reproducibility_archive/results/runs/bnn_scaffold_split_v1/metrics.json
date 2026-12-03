@@ -1,0 +1,36 @@
+{
+  "Y_mean": "tensor([ 6.8666,  6.6113, -0.2616,  6.4612,  7.0222])",
+  "Y_std": "tensor([1.2010, 1.3484, 0.5104, 1.9692, 0.8980])",
+  "run_tag": "bnn_scaffold_split_v1",
+  "vae_checkpoint": "checkpoints/vae_ar_v2_best.pt",
+  "data_path": "data/ar_multiobj_evaluated.csv",
+  "trained_at_utc": "2026-06-02T16:39:55.755909+00:00",
+  "final_train_nll": 0.3063902186495917,
+  "split_seed": 42,
+  "test_frac": 0.2,
+  "n_train_molecules": 2265,
+  "n_test_molecules": 560,
+  "n_train_scaffolds": 763,
+  "n_test_scaffolds": 191,
+  "train_metrics_normalized": {
+    "nll": 0.2924761176109314,
+    "mae_per_objective": {
+      "AR_pIC50": 0.6235531568527222,
+      "AR_V7_pIC50": 0.628335177898407,
+      "logBB": 0.6882610321044922,
+      "HalfLife_h": 0.6781442165374756,
+      "hERG_pIC50": 0.6594702005386353
+    }
+  },
+  "test_metrics_normalized": {
+    "nll": 0.29628974199295044,
+    "mae_per_objective": {
+      "AR_pIC50": 0.5642024278640747,
+      "AR_V7_pIC50": 0.5923110246658325,
+      "logBB": 0.7729259729385376,
+      "HalfLife_h": 0.7053364515304565,
+      "hERG_pIC50": 0.6335040330886841
+    }
+  },
+  "test_scaffold_mae_mean": 0.6536559820175171
+}

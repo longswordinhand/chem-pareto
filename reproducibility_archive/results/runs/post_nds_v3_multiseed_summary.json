@@ -1,0 +1,29 @@
+{
+  "tag_prefix": "post_nds_v3",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "completed_runs": 3,
+  "nd_front_size_mean": 26.0,
+  "nd_front_size_std": 2.943920288775949,
+  "runs": [
+    {
+      "seed": 42,
+      "nd_front_size": 29,
+      "final_delta_hv_sum": 0.0
+    },
+    {
+      "seed": 43,
+      "nd_front_size": 22,
+      "final_delta_hv_sum": 0.0
+    },
+    {
+      "seed": 44,
+      "nd_front_size": 27,
+      "final_delta_hv_sum": 0.0
+    }
+  ],
+  "finished_at_utc": "2026-06-02T16:18:06.751304+00:00"
+}

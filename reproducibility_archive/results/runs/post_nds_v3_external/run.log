@@ -1,0 +1,11 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+               Model    mean      std     ci_lo     ci_hi    min  n  top_n              metric
+  Random latent (v3) -7.4755 3.454991 -8.837525 -5.873975 -11.15 20     20 GNINA_Vina_kcal_mol
+   Uniform pool (v3) -8.7925 0.524674 -9.026013 -8.578987  -9.89 20     20 GNINA_Vina_kcal_mol
+Halogen enum (audit) -8.6930 0.440909 -8.878000 -8.504487  -9.47 20     20 GNINA_Vina_kcal_mol
+✅ External baselines under /data/home/yguo56/projects/chem-pareto/results/runs/post_nds_v3_external
+

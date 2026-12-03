@@ -1,0 +1,6 @@
+file,n_unique,exact_training_smiles_overlap,training_scaffold_overlap
+results/top_candidates.csv,11,0,11
+results/final_v3_evaluation.csv,11,0,11
+results/docking_results_final.csv,20,20,0
+results/final_candidate_assessment.csv,19,19,0
+results/manuscript_table_1.csv,19,19,0

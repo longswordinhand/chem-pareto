@@ -1,0 +1,17 @@
+{
+  "42": {
+    "size": 14,
+    "nonzero_snapshots": 1,
+    "reference_matches_legacy": true
+  },
+  "43": {
+    "size": 17,
+    "nonzero_snapshots": 2,
+    "reference_matches_legacy": true
+  },
+  "44": {
+    "size": 16,
+    "nonzero_snapshots": 1,
+    "reference_matches_legacy": true
+  }
+}

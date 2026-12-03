@@ -1,0 +1,20 @@
+{
+  "run_tag": "jmgm_dec2026_purehv_seed44",
+  "seed": 44,
+  "started_at_utc": "2026-12-02T04:32:06.382413+00:00",
+  "episodes": 10000,
+  "vae_checkpoint": "checkpoints/vae_ar_v2_best.pt",
+  "bnn_checkpoint": "checkpoints/bnn_proxy_best.pt",
+  "bnn_run_tag": "post_nds_v1",
+  "hv_ref_min": [
+    2.2095762807390815,
+    2.1727014194697967,
+    29.388996347582516,
+    3.2434721757428115,
+    2.645149902997982
+  ],
+  "hv_ref_method": "winsorized_max_99th_plus_margin",
+  "archive_init": "empty",
+  "archive_method": "exact_nds_with_crowding_truncation",
+  "advantage": "hypervolume_increment"
+}

@@ -1,0 +1,11 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+              Model    mean       std     ci_lo  ...    min   n  top_n  n_bootstrap
+0      Flat RL (v3) -7.6325  2.530269 -8.617038  ... -10.31  20     20        10000
+1  Weighted RL (v3) -8.0025  2.556049 -9.009000  ... -10.54  20     20        10000
+2       MO-PPO (v3) -5.2270  3.480833 -6.585513  ...  -9.16  20     20        10000
+
+[3 rows x 9 columns]
+✅ Matched comparison complete under /data/home/yguo56/projects/chem-pareto/results/runs/post_nds_v3_baselines

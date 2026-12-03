@@ -1,0 +1,38 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina  master:e9cb230+   Built Feb 11 2023.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+WARNING: No GPU detected. CNN scoring will be slow.
+Recommend running with single model (--cnn crossdock_default2018)
+or without cnn scoring (--cnn_scoring=none).
+
+Commandline: /data/home/yguo56/projects/chem-pareto/data/docking/gnina_v1.0.3 -r /data/home/yguo56/projects/chem-pareto/data/docking/receptor.pdb -l /data/home/yguo56/projects/chem-pareto/results/revision/docking_prospective_analogues/rev_mol_8.sdf --autobox_ligand /data/home/yguo56/projects/chem-pareto/data/docking/reference_ligand.pdb -o /data/home/yguo56/projects/chem-pareto/results/revision/docking_prospective_analogues/rev_mol_8_docked.sdf --exhaustiveness 8 --cpu 8 --no_gpu --cnn_scoring none
+Using random seed: -1197546680
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+ | pose 0 | initial pose not within box
+ | pose 0 | ligand outside box
+
+mode |  affinity  |    CNN     |   CNN
+     | (kcal/mol) | pose score | affinity
+-----+------------+------------+----------
+    1       -7.98      -1.0000      0.000
+    2       -7.98      -1.0000      0.000
+    3       -7.32      -1.0000      0.000
+    4       -7.28      -1.0000      0.000
+    5       -6.85      -1.0000      0.000
+    6       -6.79      -1.0000      0.000
+    7       -6.73      -1.0000      0.000
+    8       -6.61      -1.0000      0.000
+    9       -6.61      -1.0000      0.000

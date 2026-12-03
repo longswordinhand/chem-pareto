@@ -1,0 +1,8 @@
+{
+  "n_total": 868,
+  "n_scaffold_match": 620,
+  "n_scaffold_novel": 248,
+  "top8_scaffold_match": 6,
+  "enumeration": "halogen+scaffold_hop",
+  "n_seeds": 65
+}

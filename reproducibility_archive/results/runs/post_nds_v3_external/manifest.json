@@ -1,0 +1,46 @@
+{
+  "protocol": "external_baselines_same_bnn",
+  "seed": 42,
+  "n_rollouts": 200,
+  "max_steps": 5,
+  "top_n": 20,
+  "decode_pool_size": 490,
+  "bnn_checkpoint": "/data/home/yguo56/projects/chem-pareto/checkpoints/bnn_proxy_best.pt",
+  "enum_csv": "/data/home/yguo56/projects/chem-pareto/results/revision/prospective_analogues.csv",
+  "finished_at_utc": "2026-06-03T15:55:13.271354+00:00",
+  "stats": [
+    {
+      "Model": "Random latent (v3)",
+      "mean": -7.475499999999999,
+      "std": 3.4549910122512393,
+      "ci_lo": -8.837525000000001,
+      "ci_hi": -5.873975,
+      "min": -11.15,
+      "n": 20,
+      "top_n": 20,
+      "metric": "GNINA_Vina_kcal_mol"
+    },
+    {
+      "Model": "Uniform pool (v3)",
+      "mean": -8.7925,
+      "std": 0.524674084300761,
+      "ci_lo": -9.0260125,
+      "ci_hi": -8.578987499999997,
+      "min": -9.89,
+      "n": 20,
+      "top_n": 20,
+      "metric": "GNINA_Vina_kcal_mol"
+    },
+    {
+      "Model": "Halogen enum (audit)",
+      "mean": -8.693000000000001,
+      "std": 0.44090934740780785,
+      "ci_lo": -8.878,
+      "ci_hi": -8.5044875,
+      "min": -9.47,
+      "n": 20,
+      "top_n": 20,
+      "metric": "GNINA_Vina_kcal_mol"
+    }
+  ]
+}

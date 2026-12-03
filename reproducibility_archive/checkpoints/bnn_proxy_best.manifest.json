@@ -1,0 +1,11 @@
+{
+  "Y_mean": "tensor([ 6.8311,  6.5582, -0.2438,  6.4053,  7.0808])",
+  "Y_std": "tensor([1.1769, 1.3305, 0.5146, 1.9727, 0.8846])",
+  "run_tag": "post_nds_v1",
+  "vae_checkpoint": "checkpoints/vae_ar_v2_best.pt",
+  "data_path": "data/ar_multiobj_evaluated.csv",
+  "proxy_source": "scripts/evaluate_objectives.py (deterministic)",
+  "trained_at_utc": "2026-06-02T15:14:45.843440+00:00",
+  "final_nll": 0.2823444743725387,
+  "epochs": 100
+}

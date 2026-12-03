@@ -1,0 +1,47 @@
+{
+  "protocol": "matched_policy_decode_top_n_dock",
+  "tag_prefix": "post_nds_v3",
+  "seed": 42,
+  "top_n": 20,
+  "bnn_checkpoint": "/data/home/yguo56/projects/chem-pareto/checkpoints/bnn_proxy_best.pt",
+  "moppo_policy": "/data/home/yguo56/projects/chem-pareto/results/runs/post_nds_v3_seed42/moppo_final.pt",
+  "decode_pool_size": 490,
+  "n_rollouts": 200,
+  "finished_at_utc": "2026-06-03T15:42:33.558045+00:00",
+  "comparison_stats": [
+    {
+      "Model": "Flat RL (v3)",
+      "mean": -7.6324999999999985,
+      "std": 2.5302691244421536,
+      "ci_lo": -8.6170375,
+      "ci_hi": -6.465974999999999,
+      "min": -10.31,
+      "n": 20,
+      "top_n": 20,
+      "n_bootstrap": 10000
+    },
+    {
+      "Model": "Weighted RL (v3)",
+      "mean": -8.0025,
+      "std": 2.5560493261857715,
+      "ci_lo": -9.008999999999999,
+      "ci_hi": -6.823950000000002,
+      "min": -10.54,
+      "n": 20,
+      "top_n": 20,
+      "n_bootstrap": 10000
+    },
+    {
+      "Model": "MO-PPO (v3)",
+      "mean": -5.226999999999999,
+      "std": 3.480833384784681,
+      "ci_lo": -6.585512500000001,
+      "ci_hi": -3.5974874999999993,
+      "min": -9.16,
+      "n": 20,
+      "top_n": 20,
+      "n_bootstrap": 10000
+    }
+  ],
+  "comparison_stats_file": "comparison_stats_v3_matched_top20.csv"
+}
